@@ -1,4 +1,4 @@
-# Dinosaur Runner with Sound
+# Dinosaur Runner with Sound — PRO-C37
 
 A p5.play endless runner with scrolling scenery, obstacles, score, restart, and sounds for jumps, checkpoints and collisions. Use Space to jump and the restart icon after a collision.
 
